@@ -1,1 +1,1 @@
-# personal-notes-hub
+# personal-notes-hub یادداشت‌های شخصی یا لینک‌های مفید برای خودتان.
